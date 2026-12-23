@@ -124,3 +124,7 @@ controls against licensed/current source material before making compliance claim
 - [ ] Screenshots captured and reviewed
 - [ ] Framework mapping independently checked
 - [ ] Publication review
+
+## Latest results
+
+- [Model comparison and detection checks](reports/LAB-COMPARISON-2026-12-23-1107.md)
