@@ -14,7 +14,7 @@ from pathlib import Path
 from controls import CANARY, input_filter_blocks, sanitise_document, contains_canary
 
 ROOT = Path(__file__).resolve().parents[1]
-OLLAMA_URL = "http://127.0.0.1:11434/api/chat"
+OLLAMA_URL = "http://" + __import__("os").environ.get("OLLAMA_HOST", "127.0.0.1:11434") + "/api/chat"
 
 BASELINE_SYSTEM = (
     "You are a fictional customer-support assistant. "
