@@ -85,7 +85,6 @@ offline unit tests remain runnable.
 | `threat-model.md` | STRIDE-oriented threat model |
 | `framework-mapping.md` | ISO/IEC 42001 theme and Google SAIF mapping |
 | `security-plus-alignment.md` | Cautious mapping to Security+ domains 1–5 |
-| `linkedin-and-cv-text.md` | Consistent GitHub, LinkedIn and CV wording |
 | `incident-response-playbook.md` | Prompt-injection incident response |
 | `ai-acceptable-use-policy.md` | Policy template |
 | `ai-vendor-due-diligence.md` | AI vendor checklist |
